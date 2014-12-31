@@ -22,4 +22,4 @@ After you installed Java, Python, Jython, Robot Framework and Sikulix (in that o
 - PATH = you need sikulix, jython, python and java to be on path 
 (e.g. C:\sikulix;C:\jython253;C:\jython253\bin;C:\Python27\;C:\Python27\Scripts;%JAVA_HOME%\bin)
 
-[How-To: Change/Add System Environment Variables](http://githob.com)
+[How-To: Change/Add System Environment Variables](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/wiki/How-To:-Change-Add-System-Environment-Variables)
