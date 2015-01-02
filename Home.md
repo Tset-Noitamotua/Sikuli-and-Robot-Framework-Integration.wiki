@@ -5,11 +5,11 @@ This github repo contains the (modified) files for Mike´s tutorial "How-To: Sik
 The purpose of this repo is to update Mike´s files to make his Tutorial work under Windows 8.1 and the latest versions of SikuliX (1.1.0) and Robot Framework (2.8.6).
 
 ## Content
-- [Introduction](#)
-- [Integration Details](#)
-- [Step 0: Installation](#)
-- [Step 1: Run Sikulix Scripts From Command Line](#)
-- [Step 2: Run Sikulix Scripts From Robot Framework ](#)
-- [Step 3: Enhance Robot Framework Reports With Sikulix Screenshots](#)
-- [Summary](#)
-- [References](#)
+- [Introduction](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/wiki/Introduction)
+- [Integration Details](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/wiki/Integration-Details)
+- [Step 0: Installation](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/wiki/Step-0:-Installation)
+- [Step 1: Run Sikulix Scripts From Command Line](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/wiki/Step-1:-Run-Sikulix-Scripts-From-Command-Line)
+- [Step 2: Run Sikulix Scripts From Robot Framework ](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/wiki/Step-2:-Run-Sikulix-Scripts-From-Robot-Framework)
+- [Step 3: Enhance Robot Framework Reports With Sikulix Screenshots](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/wiki/Step-3:-Enhance-Robot-Framework-Reports-With-Sikulix-Screenshots)
+- [Summary](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/wiki/Summary)
+- [References](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/wiki/References)
