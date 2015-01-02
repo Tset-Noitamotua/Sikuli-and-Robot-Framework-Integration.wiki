@@ -8,7 +8,6 @@ The purpose of this repo is to update Mike´s files to make his Tutorial work un
 - [Introduction](#)
 - [Integration Details](#)
 - [Step 0: Installation](#)
-  - [System Configuration Setup](#)
 - [Step 1: Run Sikulix Scripts from command line](#)
 - [Step 2: Run Sikulix Scripts from Robot Framework ](#)
   (Upgrade Sikuli Scripts to Test Libraries)
