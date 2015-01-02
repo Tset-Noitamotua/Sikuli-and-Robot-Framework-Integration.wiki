@@ -1,7 +1,16 @@
-### Welcome to the Sikuli-and-Robot-Framework-Integration Project II wiki!
+### Welcome to the SikuliX-and-Robot-Framework-Integration Project Wiki!
 
-This github repo contains the files for Mike´s tutorial "How-To: Sikuli and Robot Framework Integration" which can be found on his blog: [Mike´s Cognition](http://blog.mykhailo.com/2011/02/how-to-sikuli-and-robot-framework.html). As the tutorial is from 2011 it is not up to date any more. But it es still great work and very usefull today ... though some changes need to be done to make it work under Windows 8.1 und the latest version of Sikuli (Sikulix 1.1.0) as a few things changed over the years. Here this repo comes into play!
+This github repo contains the (modified) files for Mike´s tutorial "How-To: Sikuli and Robot Framework Integration" which can be found on his blog: [Mike´s Cognition](http://blog.mykhailo.com/2011/02/how-to-sikuli-and-robot-framework.html). 
+
+The purpose of this repo is to update Mike´s files to make his Tutorial work under Windows 8.1 and the latest versions of SikuliX (1.1.0) and Robot Framework (2.8.6).
 
 ## Content
-1. [System Configuration Setup](#)
-2. [Installation](#)
+- [Introduction](#)
+- [Integration Details](#)
+- **[Step 0: Installation](#)**
+  - [System Configuration Setup](#)
+- **[Step 1: Run Sikulix Scripts from command line](#)**
+- **[Step 2: Run Sikulix Scripts from Robot Framework ](#)**(Upgrade Sikuli Scripts to Test Libraries)
+- **[Step 3: Enhance Robot Framework reports with Sikulix screenshots](#)**
+- [Summary](#)
+- [References](#)
