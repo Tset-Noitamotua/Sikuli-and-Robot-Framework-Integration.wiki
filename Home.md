@@ -7,10 +7,11 @@ The purpose of this repo is to update Mike´s files to make his Tutorial work un
 ## Content
 - [Introduction](#)
 - [Integration Details](#)
-- **[Step 0: Installation](#)**
+- [Step 0: Installation](#)
   - [System Configuration Setup](#)
-- **[Step 1: Run Sikulix Scripts from command line](#)**
-- **[Step 2: Run Sikulix Scripts from Robot Framework ](#)**(Upgrade Sikuli Scripts to Test Libraries)
-- **[Step 3: Enhance Robot Framework reports with Sikulix screenshots](#)**
+- [Step 1: Run Sikulix Scripts from command line](#)
+- [Step 2: Run Sikulix Scripts from Robot Framework ](#)
+  (Upgrade Sikuli Scripts to Test Libraries)
+- [Step 3: Enhance Robot Framework reports with Sikulix screenshots](#)
 - [Summary](#)
 - [References](#)
