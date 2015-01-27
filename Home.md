@@ -2,7 +2,7 @@
 
 This github repo contains the (modified) files for Mike´s tutorial "How-To: Sikuli and Robot Framework Integration" which can be found on his blog: [Mike´s Cognition](http://blog.mykhailo.com/2011/02/how-to-sikuli-and-robot-framework.html). 
 
-The purpose of this repo is to update Mike´s files to make his Tutorial work under Windows 8.1 and the latest versions of SikuliX (1.1.0) and Robot Framework (2.8.6).
+The purpose of this repo is to update Mike´s files to make his Tutorial work under Windows 8.1 and the latest versions of SikuliX (1.1.0) and Robot Framework (2.8.7).
 
 ## Content
 - [Introduction](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/wiki/Introduction)
