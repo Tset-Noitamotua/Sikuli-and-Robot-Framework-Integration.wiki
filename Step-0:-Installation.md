@@ -6,7 +6,7 @@
 
 This How-To is for Windows 7 & Windows 8.1. For other Windows versions (e.g. XP) at least the screenshots of calculator and his buttons have to be changed.
 
-**TODO:** This was made on German Windows version, but adjusting to English version requires only a little change and is described below.
+**TODO:** This was made on German Windows version, but adjusting to English version requires only a little change and is described [below](#adjusting-for-english-windows-version).
 
 ## Prerequisites
 
