@@ -1,33 +1,35 @@
 **NOTE:** This is work in progress and not complete yet!!!
 
-## Warning!
+This How-To is for Windows 7 & Windows 8.1. For other Windows versions (e.g. XP) at least the screenshots of calculator and his buttons have to be changed. Moreover this was made with a German Windows version but adjusting to English version requires only little change and is described [below](#adjusting-for-english-windows-version).
 
-**NOTE:** The correct installation of all parts might be the hardest part of this tutorial and the key factor to success :+1:. Please try to stick to this instructions and especially **DO NOT MIX 32 bit and 64 bit versions of tools** to be installed. I recommend to use 32 bit versions for all components even on a 64 bit Windows (e.g. Java + 32 bit + Python 32 bit + Robot Framework 32 bit etc.) No guarantee for the use of 64 bit components!  
+## WARNING!
 
-This How-To is for Windows 7 & Windows 8.1. For other Windows versions (e.g. XP) at least the screenshots of calculator and his buttons have to be changed.
+The correct installation of all components might be the hardest part of this tutorial and the key factor to success :+1:.
 
-**TODO:** This was made on German Windows version, but adjusting to English version requires only a little change and is described [below](#adjusting-for-english-windows-version).
+Please try to stick to this instructions and especially **DO NOT MIX 32 bit and 64 bit versions of components** to be installed. I recommend to use 32 bit versions for all components even on 64bit Windows (e.g. Java + 32 bit + Python 32 bit + Robot Framework 32 bit etc.) No guarantee for the use of 64 bit components!
 
 ## Prerequisites
 
-You will need the following components to be installed on your 32bit or 64bit test machine to get all three steps of the tutorial working:
+You will need the following components (preferably as 32bit versions) to be installed on your 32bit or 64bit test machine AND some system configuration done to get all three steps of the tutorial working:
 
 - Java 1.8.0_05 JRE or JDK
 - Jython 2.7 beta3
 - Python 2.7.3
 - Robot Framework 2.8.7
 - SikuliX 1.1.0
+- Cofiguration of system environment variables
 
-Earlier versions of this components may work, too - but we want this to be uptodate, don´t we?
+Earlier versions of above components may work, too - but we want this to be uptodate and easy to support you with possible questions. So if you don´t have to use a specific legacy versions pleas use or update to the above mentioned. If your system allready meets this preconditions then you can skip or just skim the next sections and after checking the [configuration of your system environment variables](#) start with [step 1](#) of the tutorial. 
 
 ## Installation Instructions
 
 1. Install Java & add it to PATH
 2. Install SikuliX & add it to PATH
 3. Install Jython & add it to PATH
-4. Install Robot Framework twice (once for Python, once for Jython)
-  Yes man, really!
+4. Install Robot Framework twice (once for Python, once for Jython) ... Yes man, really!
 5. Install IntelliJ IDEA IDE (optional)
+
+The following sections will describe each of the installation steps in detail.
 
 #### 1. Installing Java
 
@@ -39,11 +41,16 @@ Earlier versions of this components may work, too - but we want this to be uptod
 
 1. Download [sikulixsetup-1.1.0.jar](http://nightly.sikuli.de/sikulixsetup-1.1.0.jar)
 2. Put it for example in ```C:\SikuliX_110```. Let´s call this ```~your_path_to~\SikuliX_110``` from now on.
-3. Doubleclick downloaded .jar or alternatively in console cd into ```~your_path_to~\SikuliX_110``` and type ```java -jar sikulixsetup-1.1.0.jar``` and follow the installation instructions - I suggest to install all available options. After installation your SikuliX folder content should look like this ![SikuliX folder content after installation](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/blob/Windows-8.1/documentation/images/SikuliX_Home.png)
-4. Create a system environment variable ```SIKULIX_HOME``` with the value ```~your_path_to~\SikuliX_110\``` (NOTE the \ at the end). Then to your PATH variable add this ```%SIKULIX_HOME%;%SIKULIX_HOME%libs```
+3. Doubleclick downloaded .jar or alternatively in console cd into ```~your_path_to~\SikuliX_110``` and type ```java -jar sikulixsetup-1.1.0.jar``` and follow the installation instructions - I suggest to install all available options. After installation your SikuliX folder content should look like in this [example](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/blob/Windows-8.1/documentation/images/SikuliX_Home.png)
+4. Create a system environment variable ```SIKULIX_HOME``` with the value ```~your_path_to~\SikuliX_110\``` (note the \ at the end!). Then add ```%SIKULIX_HOME%;%SIKULIX_HOME%libs```to your PATH variable.
 
+```%SIKULIX_HOME%``` we need on PATH to be able to easyly execute ```runsikulix.cmd``` command from console.
 
+#### 5. Installing IntelliJ IDEA 14.02 with Python Plugin
 
+In IntelliJ IDEA (let´s call it IDE from now on) set Jython as project SDK and add sikulixapi.jar and
+Lib folder from SikuliX installation (~your_path_to~\SikuliX_110\Lib or ~your_path_to~\SikuliX_110\sikulixapi.jar\Lib) as external libraries to have syntax highlighting and
+code completion for both SikuliX and Python/Jython. 
 
 To be continued ...
 
