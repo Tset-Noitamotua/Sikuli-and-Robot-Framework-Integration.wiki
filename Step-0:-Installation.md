@@ -10,7 +10,7 @@ Please try to stick to this instructions and especially **DO NOT MIX 32-bit and 
 
 ## Prerequisites
 
-You will need the following components (preferably as 32bit versions) to be installed on your 32bit or 64bit test machine AND some system configuration done to get all three steps of the tutorial working:
+You will need the following components (preferably as 32-bit versions) to be installed on your 32-bit or 64-bit test machine AND some system configuration done to get all three steps of the tutorial working:
 
 - Java 1.8.0_05 JRE or JDK
 - Jython 2.7 beta3
@@ -35,7 +35,7 @@ The following sections will describe each of the installation steps in detail.
 
 1. Download [(jre-8u31-windows-i586.exe - 29.02 MB)](http://download.oracle.com/otn-pub/java/jdk/8u31-b13/jre-8u31-windows-i586.exe) from [Oracle Website](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
 2. Double click downloaded .exe & follow the instructions
-3. Add Java to system environment variable PATH (TODO: How-To)
+3. Add Java to system environment variable PATH (TODO: How-To) if it wasn´t done automatically during the installation process.
 
 #### 2. Installing SikuliX 1.1.0
 
@@ -45,6 +45,12 @@ The following sections will describe each of the installation steps in detail.
 4. Create a system environment variable ```SIKULIX_HOME``` with the value ```~your_path_to~\SikuliX_110\``` (note the \ at the end!). Then add ```%SIKULIX_HOME%;%SIKULIX_HOME%libs```to your PATH variable.
 
 ```%SIKULIX_HOME%``` we need on PATH to be able to easyly execute ```runsikulix.cmd``` command from console.
+
+#### 3. Installing Jython
+todo
+
+#### 4. Installing Robot Framework
+todo
 
 #### 5. Installing IntelliJ IDEA 14.02 with Python Plugin
 
