@@ -6,7 +6,7 @@ This How-To is for Windows 7 & Windows 8.1. For other Windows versions (e.g. XP)
 
 The correct installation of all components might be the hardest part of this tutorial and the key factor to success :+1:.
 
-Please try to stick to this instructions and especially **DO NOT MIX 32-bit and 64-bit versions of components** to be installed. I recommend to use 32 bit versions for all components even on 64bit Windows (e.g. Java 32-bit + Python 32-bit + Robot Framework 32-bit etc.) No guarantee for the use of 64-bit components!
+Please try to stick to this instructions and especially **DO NOT MIX 32-bit and 64-bit versions of components** to be installed. I recommend to use 32-bit versions for all components even on 64-bit Windows (e.g. Java 32-bit + Python 32-bit + Robot Framework 32-bit etc.) No guarantee for the use of 64-bit components!
 
 ## Prerequisites
 
