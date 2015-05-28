@@ -26,7 +26,7 @@ Earlier versions of above components may work, too - but we want this to be upto
 ## Installation Instructions
 
 1. Install Java & add it to PATH
-2. Install SikuliX & add it to PATH
+2. Install SikuliX 
 3. Install Jython & add it to PATH
 4. Install Robot Framework twice (once for Python, once for Jython) ... Yes man, really!
 5. Install IntelliJ IDEA IDE (optional)
