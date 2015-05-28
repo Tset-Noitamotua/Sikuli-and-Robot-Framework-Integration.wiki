@@ -46,7 +46,7 @@ The following sections will describe each of the installation steps in detail.
 3. Doubleclick sikulixsetup….jar or alternatively in console cd into ```~your_path_to~\SikuliX_110``` and type ```java -jar sikulixsetup….jar``` and follow the installation instructions - I suggest to install all available options. 
 4. Create a system environment variable ```SIKULIX_HOME``` with the value ```~your_path_to~\SikuliX_110\``` (note the \ at the end!). 
 
-```%SIKULIX_HOME%``` we need on PATH to be able to easyly execute ```runsikulix.cmd``` command from console.
+Environment variable ```SIKULIX_HOME``` is a convenience to be able to easyly execute ```runsikulix.cmd``` command from console.
 
 #### 3. Installing Jython
 todo
