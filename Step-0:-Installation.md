@@ -41,7 +41,7 @@ The following sections will describe each of the installation steps in detail.
 
 #### 2. Installing SikuliX 1.1.0
 
-1. Download and install according to the [SikuliX quick start information]http://sikulix.com/quickstart.html
+1. Download and install according to the [SikuliX quick start information] (http://sikulix.com/quickstart.html)
 2. Put the downloaded sikulixsetup….jar for example in ```C:\SikuliX_110```. Let´s call this ```~your_path_to~\SikuliX_110``` from now on.
 3. Doubleclick sikulixsetup….jar or alternatively in console cd into ```~your_path_to~\SikuliX_110``` and type ```java -jar sikulixsetup….jar``` and follow the installation instructions - I suggest to install all available options. After installation your SikuliX folder content should look like in this [example](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/blob/Windows-8.1/documentation/images/SikuliX_Home.png)
 4. Create a system environment variable ```SIKULIX_HOME``` with the value ```~your_path_to~\SikuliX_110\``` (note the \ at the end!). 
