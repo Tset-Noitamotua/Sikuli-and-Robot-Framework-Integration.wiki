@@ -44,7 +44,7 @@ The following sections will describe each of the installation steps in detail.
 1. Download [sikulixsetup-1.1.0.jar](http://nightly.sikuli.de/sikulixsetup-1.1.0.jar)
 2. Put it for example in ```C:\SikuliX_110```. Let´s call this ```~your_path_to~\SikuliX_110``` from now on.
 3. Doubleclick downloaded .jar or alternatively in console cd into ```~your_path_to~\SikuliX_110``` and type ```java -jar sikulixsetup-1.1.0.jar``` and follow the installation instructions - I suggest to install all available options. After installation your SikuliX folder content should look like in this [example](https://github.com/Tset-Noitamotua/Sikuli-and-Robot-Framework-Integration/blob/Windows-8.1/documentation/images/SikuliX_Home.png)
-4. Create a system environment variable ```SIKULIX_HOME``` with the value ```~your_path_to~\SikuliX_110\``` (note the \ at the end!). Then add ```%SIKULIX_HOME%;%SIKULIX_HOME%libs```to your PATH variable.
+4. Create a system environment variable ```SIKULIX_HOME``` with the value ```~your_path_to~\SikuliX_110\``` (note the \ at the end!). 
 
 ```%SIKULIX_HOME%``` we need on PATH to be able to easyly execute ```runsikulix.cmd``` command from console.
 
