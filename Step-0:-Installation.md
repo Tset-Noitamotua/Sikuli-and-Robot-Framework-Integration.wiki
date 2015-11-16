@@ -15,18 +15,18 @@ Users of 32-bit systems can chill at this point - they have no choice and so the
 You will need the following components (preferably as 32-bit versions) to be installed on your 32-bit or 64-bit test machine AND some system configuration done to get all three steps of the tutorial working:
 
 - Java 1.8.0_05 JRE or JDK
-- Jython 2.7 beta3
+- Jython 2.7.0
 - Python 2.7.3
-- Robot Framework 2.8.7
+- Robot Framework 2.9.2
 - SikuliX 1.1.0
-- Cofiguration of system environment variables
+- Configuration of system environment variables
 
-Earlier versions of above components may work, too - but we want this to be uptodate and easy to support you with possible questions. So if you don´t have to use a specific legacy versions pleas use or update to the above mentioned. If your system allready meets this preconditions then you can skip or just skim the next sections and after checking the [configuration of your system environment variables](#) start with [step 1](#) of the tutorial. 
+Earlier versions of above components may work, too - but we want this to be up to date and easy to support you with possible questions. So if you don´t have to use a specific legacy versions please use or update to the above mentioned. If your system already meets this preconditions then you can skip or just skim the next sections and after checking the [configuration of your system environment variables](#) start with [step 1](#) of the tutorial. 
 
 ## Installation Instructions
 
 1. Install Java & add it to PATH
-2. Install SikuliX 
+2. Install SikuliX
 3. Install Jython & add it to PATH
 4. Install Robot Framework twice (once for Python, once for Jython) ... Yes man, really!
 5. Install IntelliJ IDEA IDE (optional)
@@ -46,7 +46,7 @@ The following sections will describe each of the installation steps in detail.
 3. Doubleclick sikulixsetup….jar or alternatively in console cd into ```~your_path_to~\SikuliX_110``` and type ```java -jar sikulixsetup….jar``` and follow the installation instructions - I suggest to install all available options. 
 4. Create a system environment variable ```SIKULIX_HOME``` with the value ```~your_path_to~\SikuliX_110\``` (note the \ at the end!). 
 
-Environment variable ```SIKULIX_HOME``` is a convenience to be able to easyly execute ```runsikulix.cmd``` command from console.
+Environment variable ```SIKULIX_HOME``` is a convenience to be able to easily execute ```runsikulix.cmd``` command from console.
 
 #### 3. Installing Jython
 todo
